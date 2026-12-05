@@ -112,6 +112,7 @@
 - [Free design resources](https://freedesignresources.net/) - Daily Freebies for Creatives
 - [Free CSS](https://www.free-css.com/) - Free CSS has 3552 free website templates
 - [cssbuttons](https://cssbuttons.app/) - Button collection with a focus on simplicity and ease of use.
+- [Image Edit Boundary Checker](https://queststudio.io/free-tools/image-edit-boundary-checker) - Free same-size image comparison to highlight changes outside a marked edit region. No account required.
 - [Checkboxes examples](https://getcssscan.com/css-checkboxes-examples) - A list of Beautiful CSS checkboxes examples.
 
 
